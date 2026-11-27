@@ -1,0 +1,33 @@
+{
+  "name": "pii-shield",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node tests/validator.test.js"
+  },
+  "keywords": [
+    "pii",
+    "redaction",
+    "sanitization",
+    "data-privacy",
+    "verhoeff",
+    "luhn"
+  ],
+  "author": "PII Shield Team",
+  "license": "MIT",
+  "description": "100% Client-Side Zero-Server PII Data Sanitization & Redaction Studio",
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^4.7.0",
+    "tailwindcss": "^4.3.5",
+    "vite": "^6.4.6"
+  },
+  "dependencies": {
+    "lucide-react": "^1.81.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
